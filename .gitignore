@@ -1,0 +1,13 @@
+# Your own work stays on your computer: recordings, edits, tools Claude wrote, music, built styles.
+input/
+projects/
+tools/
+library/
+styles/*
+!styles/README.md
+!styles/active-style.txt
+!styles/starter/
+node_modules/
+*.mp4
+*.mov
+*.wav

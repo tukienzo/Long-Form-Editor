@@ -1,0 +1,222 @@
+{
+  "name": "Starter",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "colors": {
+    "cobalt": "#2647FF",
+    "cobalt2": "#1B33CC",
+    "ink": "#0D1020",
+    "ink2": "#161B33",
+    "rowBar": "#1F2647",
+    "text": "#FFFFFF",
+    "sky": "#9FB4FF",
+    "accent": "#2647FF",
+    "positive": "#35D7FF",
+    "negative": "#FF4D6D",
+    "outline": "rgba(13,16,32,0.85)"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Plus Jakarta Sans",
+      "weight": 800,
+      "source": "google",
+      "letterSpacing": -0.03
+    },
+    "body": {
+      "family": "Plus Jakarta Sans",
+      "weight": 700,
+      "source": "google"
+    },
+    "label": {
+      "family": "Plus Jakarta Sans",
+      "weight": 600,
+      "source": "google",
+      "letterSpacing": 0.12,
+      "case": "upper"
+    },
+    "numbers": {
+      "family": "Plus Jakarta Sans",
+      "weight": 800,
+      "source": "google",
+      "tabular": true
+    },
+    "captions": {
+      "family": "Plus Jakarta Sans",
+      "weight": 800,
+      "source": "google"
+    }
+  },
+  "type": {
+    "title": 160,
+    "titleNumber": 520,
+    "statement": 140,
+    "stat": 440,
+    "statUnit": 140,
+    "statLabel": 64,
+    "heading": 110,
+    "listItem": 64,
+    "listChip": 64,
+    "stepName": 64,
+    "body": 60,
+    "label": 40,
+    "quote": 88,
+    "quoteMark": 300,
+    "minOnGraphic": 52,
+    "compareLine": 96,
+    "splitHeading": 104,
+    "splitPoint": 72
+  },
+  "layout": {
+    "marginX": 120,
+    "marginY": 100,
+    "radius": 18,
+    "alignOnInk": "left",
+    "alignOnCobalt": "center",
+    "minContentWidth": 0.75,
+    "minContentHeight": 0.6,
+    "listRowWidth": 1500,
+    "listRowHeight": 96,
+    "listGap": 22,
+    "highlightBox": {
+      "radius": 18,
+      "padding": [
+        8,
+        22
+      ]
+    },
+    "fieldCircle": {
+      "size": 1400,
+      "opacity": 0.04
+    },
+    "fillRuleBeatsSizes": true
+  },
+  "captions": {
+    "enabled": true,
+    "coverage": "all-face",
+    "layout": "word-by-word",
+    "position": "bottom",
+    "y": 0.8,
+    "size": 76,
+    "maxWordsPerChunk": 4,
+    "maxCharsPerLine": 22,
+    "lines": 1,
+    "case": "sentence",
+    "color": "#FFFFFF",
+    "activeWordBox": {
+      "color": "#2647FF",
+      "radius": 14,
+      "padding": [
+        4,
+        14
+      ]
+    },
+    "highlight": {
+      "what": "numbers-and-names",
+      "color": "#35D7FF"
+    },
+    "outline": {
+      "width": 3,
+      "color": "rgba(13,16,32,0.85)"
+    },
+    "shadow": "0 4px 16px rgba(0,0,0,0.55)",
+    "box": null,
+    "fallback": {
+      "box": "rgba(13,16,32,0.70)",
+      "boxRadius": 18,
+      "boxPadding": [
+        10,
+        24
+      ],
+      "use": "when the background behind captions is light or busy"
+    },
+    "enter": {
+      "frames": 5,
+      "scaleFrom": 0.8,
+      "overshoot": 1.04
+    },
+    "exit": "cut",
+    "wordGapEm": 0.45
+  },
+  "pushin": {
+    "enabled": true,
+    "levels": [
+      1.06,
+      1.09,
+      1.12
+    ],
+    "max1080": 1.15,
+    "max720": 1.12,
+    "ease": "inOutSine",
+    "everyFaceLineLongerThan": 1.2,
+    "punchIn": {
+      "step": [
+        0.06,
+        0.08
+      ],
+      "maxPerLine": 1,
+      "minSecondsApart": 8,
+      "thenContinuePush": true
+    }
+  },
+  "motion": {
+    "wipeFrames": 8,
+    "contentLag": 4,
+    "enterFrames": 9,
+    "ease": "outBack",
+    "overshoot": 1.03,
+    "scaleFrom": 0.85,
+    "stagger": 5,
+    "exit": "cut",
+    "counterFrames": 18,
+    "drift": {
+      "from": 1.0,
+      "to": 1.04
+    },
+    "highlightSlideFrames": 6,
+    "cameraMoves": true,
+    "noEmptyFieldFrames": 6
+  },
+  "graphics": {
+    "types": [
+      "title",
+      "statement",
+      "stat",
+      "list",
+      "steps",
+      "compare",
+      "quote",
+      "image",
+      "split",
+      "lowerthird"
+    ],
+    "fieldFor": {
+      "title": "cobalt",
+      "stat": "cobalt",
+      "statement": "ink",
+      "list": "ink",
+      "steps": "ink",
+      "compare": "split",
+      "quote": "ink",
+      "image": "ink",
+      "split": "cobalt"
+    },
+    "shareOfRuntime": [
+      0.35,
+      0.5
+    ],
+    "maxGapSeconds": 20
+  },
+  "sound": {
+    "sfxDensity": "medium-low",
+    "musicMood": "upbeat, modern, light electronic or pop instrumental with a clear beat",
+    "musicGapDb": 15,
+    "musicCoverage": "all"
+  },
+  "background": {
+    "kind": "gradient-fields",
+    "vignette": 0
+  }
+}
